@@ -828,7 +828,7 @@ if(a.empty()) {
 ```js
 var _isValidPassword = password.length >= 4 && /^(?=.*\d).{4,}$/.test(password);
 
-if(isValidPassword) {
+if(_isValidPassword) {
 	console.log('winning');
 }
 ```
